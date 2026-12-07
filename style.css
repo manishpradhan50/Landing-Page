@@ -80,5 +80,133 @@ nav{
     background-color: gray ;
     display:flex;
     justify-content:center;
-    align-items:center
+    align-items:center;
+}
+
+.section2{
+    padding-top: 20px;
+}
+.section2 h3{
+    font-size:36px;
+    color: #1F2937;
+    font-weight: 900;
+    text-align: center;
+}
+
+/* --- ADDED STYLES BELOW --- */
+
+/* Section 2 Cards */
+.section2 {
+    padding-bottom: 80px;
+}
+
+.section2-box-container {
+    display: flex;
+    justify-content: center;
+    gap: 45px;
+    margin-top: 40px;
+}
+
+.box {
+    width: 160px;
+    text-align: center;
+}
+
+.box div {
+    height: 150px;
+    width: 150px;
+    border: 4px solid #3882F6;
+    border-radius: 15px;
+    margin: 0 auto 10px auto;
+}
+
+.box p {
+    font-size: 15px;
+    color: #4B5563;
+}
+
+/* Section 3: Quote */
+.section3 {
+    background-color: #E5E7EB;
+    padding: 100px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.quote-container {
+    max-width: 780px;
+}
+
+.quote-text {
+    font-size: 36px;
+    font-weight: 300;
+    font-style: italic;
+    color: #1F2937;
+}
+
+.quote-author {
+    font-size: 22px;
+    font-weight: 700;
+    color: #1F2937;
+    text-align: right;
+    margin-top: 10px;
+}
+
+/* Section 4: Call to Action */
+.section4 {
+    padding: 90px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.cta-box {
+    background-color: #3882F6;
+    color: #F9FAF8;
+    width: 100%;
+    max-width: 950px;
+    padding: 45px 80px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cta-text h4 {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.cta-text p {
+    font-size: 16px;
+    color: #E5E7EB;
+    margin-top: 4px;
+}
+
+.cta-box button {
+    height: 39px;
+    width: 125px;
+    font-size: 16px;
+    background-color: #3882F6;
+    color: #F9FAF8;
+    font-weight: 700;
+    border: 2px solid #F9FAF8;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cta-box button:hover {
+    background-color: #F9FAF8;
+    color: #3882F6;
+}
+
+/* Footer */
+footer {
+    background-color: #1F2937;
+    color: #F9FAF8;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
 }
